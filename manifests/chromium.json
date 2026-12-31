@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Mokumokuren",
+  "version": "0.1.0",
+  "description": "Unfurl a shop listing, every page of it, as one scrolling gallery laid over the page like a sheet of paper. (GH-MOKUMOKUREN-001)",
+  "minimum_chrome_version": "116",
+  "permissions": [
+    "contextMenus",
+    "scripting",
+    "storage",
+    "offscreen",
+    "declarativeNetRequestWithHostAccess"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "service_worker": "src/background/sw.js"
+  }
+}

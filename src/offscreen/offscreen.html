@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<!-- offscreen.html -- Chromium's hidden harvesting document.
+
+     Copyright (C) 2026 Griswold & Hamilton.
+     Project designation: GH-MOKUMOKUREN-001.
+
+     PURPOSE: a document the reader never sees, created by the
+     controller with the DOM_SCRAPING reason, whose body receives the
+     concealed frames into which further listing pages and product
+     pages are loaded.  It exists only while at least one sheet is
+     open, and is closed when the last sheet is crumpled.
+
+     SOURCES: Chrome for Developers, "chrome.offscreen".  -->
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Mokumokuren harvester</title>
+  </head>
+  <body>
+    <script src="../shared/ext.js"></script>
+    <script src="../shared/extract.js"></script>
+    <script src="../background/harvester.js"></script>
+  </body>
+</html>

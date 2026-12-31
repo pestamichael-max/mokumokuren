@@ -1,0 +1,28 @@
+2026-12-30  Griswold & Hamilton
+
+	* LICENSE, NOTICE: License under Apache-2.0.
+	* DESIGN.md: State requirements and decisions without attribution.
+	* README.md: Alpha notice and licence.
+	* .github/workflows/check.yml: New file.  Automatic unit tests.
+
+2026-11-24  Claude for Griswold & Hamilton  <noreply@anthropic.com>
+
+	Version 0.1.0: initial composition of GH-MOKUMOKUREN-001.
+
+	* src/shared/ext.js: New file.  Namespace reconciliation.
+	* src/shared/extract.js: New file.  JSON-LD, microdata and visual
+	product discernment; option reading; pagination discovery.
+	(findLoadMore): Judge visibility by computed style, not layout
+	boxes, which offscreen documents do not compute.
+	(imageWithin): Accept substantial inline images.
+	* src/background/controller.js: New file.  Context menu; arming
+	and disarming of hosts; offscreen document lifetime.
+	* src/background/harvester.js: New file.  Hidden-frame walk.
+	* src/background/sw.js: New file.  Chromium worker entry point.
+	* src/content/sheet.js: New file.  The overlay gallery.
+	* src/content/frame-reader.js: New file.  In-frame reader.
+	(growth): Await product growth rather than bare quiet.
+	* src/offscreen/offscreen.html: New file.
+	* manifests/chromium.json, manifests/gecko.json: New files.
+	* tests/unit.js, tests/e2e.mjs: New files.
+	* Makefile, README.md, DESIGN.md: New files.

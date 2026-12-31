@@ -1,0 +1,27 @@
+{
+  "manifest_version": 3,
+  "name": "Mokumokuren",
+  "version": "0.1.0",
+  "description": "Unfurl a shop listing, every page of it, as one scrolling gallery laid over the page like a sheet of paper. (GH-MOKUMOKUREN-001)",
+  "permissions": [
+    "contextMenus",
+    "scripting",
+    "storage",
+    "declarativeNetRequestWithHostAccess"
+  ],
+  "host_permissions": ["<all_urls>"],
+  "background": {
+    "scripts": [
+      "src/shared/ext.js",
+      "src/shared/extract.js",
+      "src/background/controller.js",
+      "src/background/harvester.js"
+    ]
+  },
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "mokumokuren@griswold-hamilton.invalid",
+      "strict_min_version": "128.0"
+    }
+  }
+}
