@@ -1,5 +1,11 @@
 2027-01-02  Griswold & Hamilton
 
+	* Version 0.1.1.
+	* Makefile (VERSION), manifests/chromium.json,
+	manifests/gecko.json: Version 0.1.1.
+
+2027-01-02  Griswold & Hamilton
+
 	* README.md: Rewrite in the Griswold & Hamilton README standard.
 	Add badges, a links row and a known-limitations section.  No change
 	in behaviour.

@@ -11,7 +11,7 @@
 # SOURCES: GNU Coding Standards, section 7.2 "Makefile Conventions".
 
 SHELL = /bin/sh
-VERSION = 0.1.0
+VERSION = 0.1.1
 PACKAGE = mokumokuren
 NODE = node
 ZIP = zip
