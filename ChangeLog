@@ -1,3 +1,13 @@
+2027-01-02  Griswold & Hamilton
+
+	* README.md: Rewrite in the Griswold & Hamilton README standard.
+	Add badges, a links row and a known-limitations section.  No change
+	in behaviour.
+	* .github/brand/badges/mokumokuren-badge-licence.svg,
+	.github/brand/badges/mokumokuren-badge-version.svg,
+	.github/brand/badges/mokumokuren-badge-language.svg,
+	.github/brand/badges/mokumokuren-badge-status.svg: New files.
+
 2026-12-30  Griswold & Hamilton
 
 	* LICENSE, NOTICE: License under Apache-2.0.
